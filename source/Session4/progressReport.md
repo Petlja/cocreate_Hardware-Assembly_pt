@@ -1,17 +1,5 @@
-# Produto final
+## Relatório de progresso - Relatório final
 
-Parabéns por concluir o Processo de Montagem, seu modelo agora está completo e servirá como produto final do curso.
-
-## Relatório de Progresso
-
-Você foi ótimo hoje!
-
-Por favor, reserve um momento para refletir, em grupos, sobre seu progresso e compartilhe como foi o trabalho hoje: o que você realizou, como cada membro do grupo contribuiu, se a colaboração foi eficaz e o que poderia ser melhorado, o que você aprendeu e quais são os seus próximos passos.
-
-Responda a cada pergunta da forma mais completa possível para que seu professor possa apreciar melhor seu progresso.
-
-```{raw} html
-<div style="text-align: center">
-    <iframe src="https://forms.gle/Z8JyjEtFQ9G9Lkxq6" width="100%" height="600px" frameborder="0"></iframe>
-</div>
-```
+Abram o vosso relatório de progresso e adicionem a secção final, relativa à atividade 4. Descrevam o que alcançaram, como contribuiu cada elemento do grupo, como decorreu a colaboração e o que aprenderam.
+Finalmente, releiam o relatório completo e reflitam sobre a forma como o vosso trabalho evoluiu entre a atividade 2 e a atividade 4. Em algumas frases, escrevam onde obtiveram maior progresso.
+Guardem o documento e submetam-no da forma acordada com o vosso professor.

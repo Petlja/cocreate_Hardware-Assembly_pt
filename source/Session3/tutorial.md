@@ -1,6 +1,6 @@
-# Modelo de Tutorial de Desmontagem e Montagem:
+# Modelo do tutorial de desmontagem e montagem:
 
-Utilize a seção **Inventário de Hardware** do *Modelo de Tutorial de Desmontagem e Montagem* fornecido para organizar seu trabalho de forma clara e sistemática.
+Usem a secção **Inventário de hardware** do *Modelo do Tutorial de Desmontagem e Montagem* fornecido para organizar o vosso trabalho de forma clara e sistemática.
 
 ```{raw} html
 <div style="text-align: center">

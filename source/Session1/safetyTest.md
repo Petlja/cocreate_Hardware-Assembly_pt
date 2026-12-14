@@ -1,30 +1,16 @@
-# O que você aprendeu
+# O que aprendeste
 
 ## Exercício 1:
 
-Responda às perguntas individualmente com suas próprias palavras.
-
-```{raw} html
-<div style="text-align: center">
-    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfSphDvFXdnXTVV9Yjneg6_xcWYPRJ4wxxx3joGZfXwtJ1Oyg/viewform?usp=header" width="100%" height="600px" frameborder="0"></iframe>
-</div>
-```
+Responde às questões a pares ou em grupo, com as tuas próprias palavras.
+1. Como definirias a segurança no local de trabalho e qual é o seu objetivo?
+2. Que medidas devem ser tomadas para prevenir acidentes?
+3. O que deve garantir o ambiente físico como fator geral de risco?
+4. O que é uma situação confortável?
+5. De que depende o conforto psicológico e que problemas podem surgir a curto, médio e longo prazo caso não seja alcançado?
+6. Na tua opinião, quais são os fatores gerais de risco mais importantes na manipulação de computadores? Justifica a tua resposta.
 
 ## Exercício 2:
-
-Relacione os pictogramas com seus significados usando arrastar-e-soltar.
-
-```{infonote} 
-**Precisamos de funcionalidade externa de arrastar e soltar a curto prazo!!!**
-```
-
-
-
-<!-- ```{image} images/Lesson_1_Ex_2_Task.png
-:width: 100%
-:align: center
-:alt: Diagrama do exercício de arrastar e soltar.
-``` -->
 
 ```{mchoice}
 :answer1: Descarga eletrostática;
@@ -32,7 +18,7 @@ Relacione os pictogramas com seus significados usando arrastar-e-soltar.
 :answer3: Queimadura;
 :correct: 1
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg1.png
 :width: 100px
 :align: center
@@ -42,10 +28,10 @@ Selecione o rótulo correto correspondente ao pictograma
 ```{mchoice}
 :answer1: Laser;
 :answer2: Aviso geral;
-:answer3: Perigo elétrico de alta voltagem;
+:answer3: Alta tensão;
 :correct: 2
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg2.png
 :width: 100px
 :align: center
@@ -59,7 +45,7 @@ Selecione o rótulo correto correspondente ao pictograma
 :answer3: Superfície quente;
 :correct: 2
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg3.png
 :width: 100px
 :align: center
@@ -69,10 +55,10 @@ Selecione o rótulo correto correspondente ao pictograma
 ```{mchoice}
 :answer1: Marca de certificação da UE;
 :answer2: Aviso geral;
-:answer3: Perigo elétrico de alta voltagem;
+:answer3: Alta tensão;
 :correct: 3
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg4.png
 :width: 100px
 :align: center
@@ -85,7 +71,7 @@ Selecione o rótulo correto correspondente ao pictograma
 :answer3: Explosão;
 :correct: 1
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg5.png
 :width: 100px
 :align: center
@@ -94,11 +80,11 @@ Selecione o rótulo correto correspondente ao pictograma
 
 ```{mchoice}
 :answer1: Marca de certificação da UE;
-:answer2: Certificação elétrica das Normas Europeias;
-:answer3: Marca de componente UL para os EUA e Canadá;
+:answer2: Certificação elétrica europeia;
+:answer3: Marca UL para componentes nos Estados Unidos e no Canadá;
 :correct: 3
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg6.png
 :width: 100px
 :align: center
@@ -108,10 +94,10 @@ Selecione o rótulo correto correspondente ao pictograma
 ```{mchoice}
 :answer1: Laser;
 :answer2: Explosão;
-:answer3: Perigo elétrico de alta voltagem;
+:answer3: Alta tensão;
 :correct: 1
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg7.png
 :width: 100px
 :align: center
@@ -119,12 +105,12 @@ Selecione o rótulo correto correspondente ao pictograma
 ```
 
 ```{mchoice}
-:answer1: Alta temperatura;
+:answer1: Temperatura elevada;
 :answer2: Superfície quente;
 :answer3: Aviso geral;
 :correct: 1
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg8.png
 :width: 100px
 :align: center
@@ -133,11 +119,11 @@ Selecione o rótulo correto correspondente ao pictograma
 
 ```{mchoice}
 :answer1: Marca de certificação da UE;
-:answer2: Certificação elétrica das Normas Europeias;
+:answer2: Certificação elétrica europeia;
 :answer3: Descarga eletrostática;
 :correct: 1
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg9.png
 :width: 100px
 :align: center
@@ -150,7 +136,7 @@ Selecione o rótulo correto correspondente ao pictograma
 :answer3: Laser;
 :correct: 2
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg10.png
 :width: 100px
 :align: center
@@ -163,7 +149,7 @@ Selecione o rótulo correto correspondente ao pictograma
 :answer3: Frágil;
 :correct: 2
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg11.png
 :width: 100px
 :align: center
@@ -171,41 +157,25 @@ Selecione o rótulo correto correspondente ao pictograma
 ```
 
 ```{mchoice}
-:answer1: Marca de componente UL para os EUA e Canadá
+:answer1: Marca UL para componentes nos Estados Unidos e no Canadá
 :answer2: Marca de certificação da UE;
-:answer3: Certificação elétrica das Normas Europeias;
+:answer3: Certificação elétrica europeia;
 :correct: 3
 
-Selecione o rótulo correto correspondente ao pictograma
+Seleciona a etiqueta correta correspondente ao pictograma
 ```{image} images/Qimg12.png
 :width: 100px
 :align: center
 :alt: Diagrama do exercício de arrastar e soltar.
 ```
 
-<!-- Rótulos e lista de solução final:
-
-1. Descarga eletrostática  
-2. Perigo elétrico de alta voltagem  
-3. Perigo de laser  
-4. Perigo de explosão  
-5. Aviso geral  
-6. Perigo de frágil  
-7. Perigo de alta temperatura  
-8. Perigo de superfície quente  
-9. Perigo de queimadura  
-10. Marca de componente UL para os EUA e Canadá  
-11. Marca de certificação da UE  
-12. Certificação elétrica das Normas Europeias -->
-
 
 ## Exercício 3:
 
-Nos grupos que você formou para as próximas sessões, discutam e encontrem soluções para as situações apresentadas. Vocês terão 7 minutos para esta tarefa. Depois, cada grupo apresentará suas soluções para toda a turma.
+Nas equipas que formaste para as próximas sessões, discutam e encontrem soluções para as situações apresentadas. Terão 7 minutos para realizar esta tarefa. Depois, cada equipa apresentará as suas soluções a toda a turma.
 
-1. Um equipamento acabou de chegar à oficina para conserto, e você precisa abri-lo para ver o que há de errado, pois ele não liga. Quais precauções você deve tomar? Explique cada uma.
+1. Acabou de chegar à oficina um equipamento para reparar e é necessário abri-lo para descobrir o problema, uma vez que não liga. Que precauções deves tomar? Explica cada uma delas.
 
-2. Em relação aos sistemas de extinção de incêndio, que tipo de extintor você usaria para apagar um incêndio que começou em um PC aberto que você estava consertando?
+2. Relativamente aos sistemas de extinção de incêndios, que tipo de extintor utilizarias para apagar um incêndio iniciado num PC aberto que estavas a reparar?
 
-3. Qual equipamento de proteção básico você deve usar na oficina para reduzir os riscos associados ao equipamento de informática?
-
+3. Que equipamento básico de proteção deves utilizar na oficina para reduzir os riscos associados ao equipamento informático?

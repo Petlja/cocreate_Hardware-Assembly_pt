@@ -1,8 +1,8 @@
-# Desenvolvendo um Tutorial de Montagem
+# Elaboração de um tutorial de montagem
 
-## Modelo de Tutorial de Desmontagem e Montagem:
+## Modelo do tutorial de desmontagem e montagem:
 
-Utilize a seção **Processo de Montagem** do *Modelo de Tutorial de Desmontagem e Montagem* fornecido para organizar seu trabalho de forma clara e sistemática.
+Usem a secção **Processo de montagem** do *Modelo do Tutorial de Desmontagem e Montagem* fornecido para organizar o vosso trabalho de forma clara e sistemática.
 
 ```{raw} html
 <div style="text-align: center">

@@ -1,7 +1,6 @@
-# Visão Geral
-
+# Visão geral
 ```{suggestionnote}
-Nesta sessão você irá:
-- Formar equipes para o trabalho e aprender **como colaborar efetivamente** dentro do seu grupo.
-- Revisar **protocolos de segurança** para remoção e manuseio seguro dos componentes.
+Nesta sessão, irá:
+- Formar equipas para o trabalho seguinte e aprender **como colaborar eficazmente** dentro da sua equipa.
+- Rever os **protocolos de segurança** para retirar e manusear componentes em segurança.
 ```

@@ -1,11 +1,11 @@
-# Desenvolvendo um Tutorial de Desmontagem
+# Elaboração de um tutorial de desmontagem
 
-## Modelo de Tutorial de Desmontagem e Montagem:
+## Modelo do tutorial de desmontagem e montagem:
 
-Utilize a seção **Processo de Desmontagem** do *Modelo de Tutorial de Desmontagem e Montagem* fornecido para organizar seu trabalho de forma clara e sistemática.
+Usem a secção **Processo de desmontagem** do *Modelo do Tutorial de Desmontagem e Montagem* fornecido para organizar o vosso trabalho de forma clara e sistemática.
 
 ```{suggestionnote}
-**Importante:** Você continuará adicionando a este mesmo modelo ao longo do curso. Ao final, ele detalhará o processo de desmontagem, os componentes de hardware e o processo de montagem. Juntos, isto se tornará seu **produto final**.
+**Importante:** Vão continuar a adicionar conteúdo a este mesmo modelo ao longo do curso. No final, este incluirá o processo de desmontagem, os componentes de hardware e o processo de montagem. Em conjunto, estes elementos constituirão o **produto final**.
 ```
 
 ```{raw} html

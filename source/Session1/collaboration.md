@@ -1,38 +1,38 @@
 # Colaboração
 
-## Como colaborar efetivamente
+## Como colaborar eficazmente
 
-Desenvolver habilidades de colaboração dentro do seu grupo é essencial para esta atividade. Ao realizar cada tarefa, siga estas regras para garantir um processo de colaboração **inclusivo, respeitoso e de co-responsabilidade**.
+Desenvolver competências de colaboração dentro da equipa é essencial para esta atividade. Ao realizar cada tarefa, sigam estas regras para garantir um processo de colaboração **inclusivo, respeitoso e corresponsável**.
 
-Seu grupo será **avaliado quanto à eficácia** (1 – Não seguido de forma alguma; 2 – Na maioria das vezes não seguido; 3 – Na maioria das vezes seguido; 4 – Totalmente seguido) com que demonstra cada um destes aspectos do trabalho em equipe.
+A vossa equipa será **avaliada quanto à eficácia** (1 – Não respeitou nada; 2 – Respeitou na maioria dos casos não; 3 – Respeitou na maioria dos casos; 4 – Respeitou totalmente) com que demonstra cada um destes aspetos do trabalho em equipa.
 
 ```{infonote}
 **Regras de colaboração:**
-1. Todos somos iguais e nos respeitamos.
-2. Mantemos um bom ambiente mesmo quando pensamos diferente.
-3. Todos somos responsáveis pelo trabalho e pelos resultados do grupo.
-4. Ajudamos todos a contribuir para o trabalho em grupo.
-5. Buscamos envolver todos nas decisões.
-6. Consideramos muitas ideias antes de escolher a melhor.
-7. Desenvolvemos as ideias, pesamos argumentos e elaboramos soluções.
-8. Usamos sabiamente nosso tempo para trabalhar na tarefa.
-9. Monitoramos o progresso e planejamos o próximo passo.
+1. Somos todos iguais e respeitamo-nos uns aos outros.
+2. Promovemos um bom ambiente, mesmo quando pensamos de formas diferentes.
+3. Todos somos responsáveis pelo trabalho e pelos resultados da equipa.
+4. Ajudamos todos a participar no trabalho de grupo.
+5. Esforçamo-nos por envolver todos na tomada de decisões.
+6. Consideramos várias ideias antes de escolher a melhor.
+7. Desenvolvemos ideias, ponderamos argumentos e encontramos soluções.
+8. Usamos o tempo de forma adequada para trabalhar na tarefa.
+9. Acompanhamos o progresso e planificamos o passo seguinte.
 ```
 
-**Exercício.** Leia as cinco situações problemáticas que ocorreram em equipes de alunos ao realizar uma tarefa semelhante à sua.
+**Exercício.** Leiam as cinco situações problemáticas que ocorreram em equipas de estudantes ao realizarem uma tarefa semelhante à vossa.
 
-1) No início da atividade, um aluno admite: “Nunca abri um computador antes, então acho que não vou ajudar muito.” O restante do grupo aceita isso sem discutir e permite que o aluno fique de lado. Durante toda a sessão, o aluno apenas passa as ferramentas quando solicitado e não participa da documentação ou da tomada de decisões. Ao final, o aluno se sente desconectado e excluído, e não desenvolveu as habilidades pretendidas pela atividade.
+1) No início da atividade, um estudante admite: «Nunca abri um computador antes, por isso não acho que vá ser muito útil.» Os restantes elementos da equipa aceitam esta situação sem discussão e deixam o estudante sentado à parte. Ao longo da sessão, o estudante apenas passa ferramentas quando lhe pedem e não participa na elaboração da documentação nem na tomada de decisões. No final, sente-se afastado e excluído e não desenvolveu as competências pretendidas pela atividade.
 
-2) Ao remontar o computador, um aluno percebe que está faltando um parafuso. Outro aluno o culpa em voz alta, causando tensão no grupo. O clima da equipe fica negativo e eles têm dificuldade para continuar trabalhando juntos.
+2) Enquanto volta a montar o computador, um estudante verifica que falta um parafuso. Outro estudante culpa-o em voz alta, criando tensão no grupo. O ambiente na equipa torna-se negativo e têm dificuldade em continuar a trabalhar em conjunto.
 
-3) Dois alunos discordam sobre a ordem correta para remover os componentes. Em vez de discutir calmamente, começam a discutir e o grupo perde tempo. As anotações do tutorial ficam confusas devido à falta de decisões claras.
+3) Dois estudantes discordam sobre a ordem correta para retirar os componentes. Em vez de conversar com calma, começam a discutir e o grupo perde tempo. Os apontamentos do tutorial tornam-se confusos devido à falta de decisões claras.
 
-4) Ao preparar o tutorial, dois alunos discordam sobre o nível de detalhamento das descrições dos passos. Um insiste em notas muito curtas com fotos, enquanto o outro quer explicações longas. O grupo não consegue avançar por causa do desacordo.
+4) Enquanto preparavam o tutorial, dois estudantes discordam sobre o nível de detalhe das descrições dos passos. Um insiste em apontamentos muito curtos com fotografias, enquanto o outro pretende explicações extensas. O grupo não consegue avançar devido a este desacordo.
 
-5) O grupo combinou que um aluno tiraria fotos durante a desmontagem. Ao final da tarefa, percebem que as fotos estão borradas e incompletas, e o tutorial não pode ser finalizado adequadamente. Os outros membros do grupo ficam chateados.
+5) O grupo tinha combinado que um estudante tiraria fotografias durante a desmontagem. No final da tarefa, verificam que as fotografias estão desfocadas e incompletas e que o tutorial não pode ser concluído corretamente. Os restantes elementos do grupo ficam descontentes.
 
-Nos grupos que você formou, **discutam a situação e cheguem a uma solução**. Ao fazer isso, reflitam sobre as seguintes questões:
-1. O que os membros da equipe fizeram de errado e quais regras de colaboração foram violadas nesta situação?
-1. Quais regras seu grupo aplicou para resolver o problema?
-1. Que lições podem ser tiradas disso para melhorar o trabalho em equipe no futuro?
+Nas equipas que formaram, **discutam a situação e acordem uma solução**. Ao fazê-lo, reflitam sobre as seguintes questões:
+1. O que fizeram mal os elementos da equipa e quais das regras de colaboração foram infringidas nesta situação?
+1. Que regras aplicou o vosso grupo para resolver o problema?
+1. Que lições podem retirar desta situação para melhorar o trabalho em equipa no futuro?
 

@@ -1,13 +1,6 @@
-# Relatório de Progresso
+# Relatório de progresso
 
-Você foi ótimo hoje!
+Abram o relatório de progresso que guardaram após a atividade 2.
+Leiam o que escreveram anteriormente e acrescentem uma nova secção sobre a atividade 3: o que alcançaram, como contribuiu cada elemento do grupo, como decorreu a colaboração, o que aprenderam e o que fariam de forma diferente da próxima vez.
+Quando tiverem terminado, guardem novamente o documento.
 
-Por favor, reserve um momento para refletir, em grupos, sobre seu progresso e compartilhe como foi o trabalho hoje: o que você realizou, como cada membro do grupo contribuiu, se a colaboração foi eficaz e o que poderia ser melhorado, o que você aprendeu e quais são os seus próximos passos.
-
-Responda a cada pergunta da forma mais completa possível para que seu professor possa apreciar melhor seu progresso.
-
-```{raw} html
-<div style="text-align: center">
-    <iframe src="https://forms.gle/Z8JyjEtFQ9G9Lkxq6" width="100%" height="600px" frameborder="0"></iframe>
-</div>
-```
